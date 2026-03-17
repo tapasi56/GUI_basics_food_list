@@ -8,7 +8,7 @@ base.title("Food list")
 
 box = Listbox(base, height= 200, width= 200, bg= "light blue", font= "arial", fg= "blue" )
 
-list_label= Label("Food list: ")
+list_label= Label(base, text= "Food list: ")
 list_label.pack()
 
 box.insert(1, "Burrito")
